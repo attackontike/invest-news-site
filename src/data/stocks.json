@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:50:01.915Z",
+  "updatedAt": "2026-11-29T21:50:01.991Z",
   "stocks": {
     "KR:005930": {
       "market": "KR",
@@ -197,13 +197,13 @@
           "date": "2026-11-27",
           "currency": "USD"
         },
-        "pe": 15.9029,
+        "pe": 16.0297,
         "eps": 9.306799999999999,
         "revenueGrowthQ": 103.21,
         "netMargin": 62.53,
         "high52": 243.37,
         "low52": 124.5,
-        "marketCap": 3598130,
+        "marketCap": 3626809,
         "dividendYield": 0.03349
       },
       "earnings": [
