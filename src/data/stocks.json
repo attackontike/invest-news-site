@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:50:02.162Z",
+  "updatedAt": "2026-12-08T21:50:02.531Z",
   "stocks": {
     "KR:005930": {
       "market": "KR",
@@ -181,20 +181,20 @@
       "name": "NVDA",
       "companyName": "NVIDIA Corporation",
       "price": {
-        "value": 130.87,
-        "change": -7.94,
-        "pct": -5.72,
-        "date": "2026-12-07",
+        "value": 129.86,
+        "change": -1.01,
+        "pct": -0.77,
+        "date": "2026-12-08",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
         "companyName": "NVIDIA Corporation",
         "price": {
-          "value": 130.87,
-          "change": -7.94,
-          "pct": -5.72,
-          "date": "2026-12-07",
+          "value": 129.86,
+          "change": -1.01,
+          "pct": -0.77,
+          "date": "2026-12-08",
           "currency": "USD"
         },
         "pe": 14.7856,
@@ -203,7 +203,7 @@
         "netMargin": 62.53,
         "high52": 243.37,
         "low52": 124.5,
-        "marketCap": 3345321.2,
+        "marketCap": 3345321,
         "dividendYield": 0.03349
       },
       "earnings": [
@@ -255,20 +255,20 @@
       "name": "TSLA",
       "companyName": "Tesla Inc",
       "price": {
-        "value": 368.12,
-        "change": -42.53,
-        "pct": -10.36,
-        "date": "2026-12-07",
+        "value": 364.7,
+        "change": -3.42,
+        "pct": -0.93,
+        "date": "2026-12-08",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
         "companyName": "Tesla Inc",
         "price": {
-          "value": 368.12,
-          "change": -42.53,
-          "pct": -10.36,
-          "date": "2026-12-07",
+          "value": 364.7,
+          "change": -3.42,
+          "pct": -0.93,
+          "date": "2026-12-08",
           "currency": "USD"
         },
         "pe": 504.0994,
