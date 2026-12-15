@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:50:01.893Z",
+  "updatedAt": "2026-12-15T21:50:02.005Z",
   "stocks": {
     "KR:005930": {
       "market": "KR",
@@ -181,29 +181,29 @@
       "name": "NVDA",
       "companyName": "NVIDIA Corporation",
       "price": {
-        "value": 123.62,
-        "change": -3.91,
-        "pct": -3.07,
-        "date": "2026-12-14",
+        "value": 119.22,
+        "change": -4.4,
+        "pct": -3.56,
+        "date": "2026-12-15",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
         "companyName": "NVIDIA Corporation",
         "price": {
-          "value": 123.62,
-          "change": -3.91,
-          "pct": -3.07,
-          "date": "2026-12-14",
+          "value": 119.22,
+          "change": -4.4,
+          "pct": -3.56,
+          "date": "2026-12-15",
           "currency": "USD"
         },
-        "pe": 13.5277,
+        "pe": 13.1129,
         "eps": 9.306799999999999,
         "revenueGrowthQ": 103.21,
         "netMargin": 62.53,
         "high52": 243.37,
-        "low52": 123.88,
-        "marketCap": 3060720,
+        "low52": 123.54,
+        "marketCap": 2966880,
         "dividendYield": 0.03349
       },
       "earnings": [
@@ -255,29 +255,29 @@
       "name": "TSLA",
       "companyName": "Tesla Inc",
       "price": {
-        "value": 362.57,
-        "change": 13.4,
-        "pct": 3.84,
-        "date": "2026-12-14",
+        "value": 366.18,
+        "change": 3.61,
+        "pct": 1,
+        "date": "2026-12-15",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
         "companyName": "Tesla Inc",
         "price": {
-          "value": 362.57,
-          "change": 13.4,
-          "pct": 3.84,
-          "date": "2026-12-14",
+          "value": 366.18,
+          "change": 3.61,
+          "pct": 1,
+          "date": "2026-12-15",
           "currency": "USD"
         },
-        "pe": 428.6287,
+        "pe": 445.0781,
         "eps": 0.9095000000000001,
         "revenueGrowthQ": -0.17,
         "netMargin": 3.11,
         "high52": 498.83,
         "low52": 297.38,
-        "marketCap": 1380184.5,
+        "marketCap": 1433151.5,
         "dividendYield": null
       },
       "earnings": [
