@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:50:02.154Z",
+  "updatedAt": "2026-12-20T21:50:01.931Z",
   "stocks": {
     "KR:005930": {
       "market": "KR",
@@ -197,13 +197,13 @@
           "date": "2026-12-18",
           "currency": "USD"
         },
-        "pe": 14.6139,
+        "pe": 14.9798,
         "eps": 9.306799999999999,
         "revenueGrowthQ": 103.21,
         "netMargin": 62.53,
         "high52": 243.37,
         "low52": 118.25,
-        "marketCap": 3306480,
+        "marketCap": 3389280,
         "dividendYield": 0.03349
       },
       "earnings": [
@@ -271,13 +271,13 @@
           "date": "2026-12-18",
           "currency": "USD"
         },
-        "pe": 461.6011,
+        "pe": 482.838,
         "eps": 0.9095000000000001,
         "revenueGrowthQ": -0.17,
         "netMargin": 3.11,
         "high52": 498.83,
         "low52": 297.38,
-        "marketCap": 1486355.6,
+        "marketCap": 1554738.4,
         "dividendYield": null
       },
       "earnings": [
