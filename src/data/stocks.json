@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:50:01.853Z",
+  "updatedAt": "2026-12-22T21:50:01.813Z",
   "stocks": {
     "KR:005930": {
       "market": "KR",
@@ -179,22 +179,22 @@
       "market": "US",
       "code": "NVDA",
       "name": "NVDA",
-      "companyName": "NVIDIA Corporation",
+      "companyName": "Nvidia Corp",
       "price": {
-        "value": 141.44,
-        "change": 0.22,
-        "pct": 0.16,
-        "date": "2026-12-21",
+        "value": 134.93,
+        "change": -6.51,
+        "pct": -4.6,
+        "date": "2026-12-22",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
-        "companyName": "NVIDIA Corporation",
+        "companyName": "Nvidia Corp",
         "price": {
-          "value": 141.44,
-          "change": 0.22,
-          "pct": 0.16,
-          "date": "2026-12-21",
+          "value": 134.93,
+          "change": -6.51,
+          "pct": -4.6,
+          "date": "2026-12-22",
           "currency": "USD"
         },
         "pe": 14.9798,
@@ -246,7 +246,7 @@
         "usDate": "2027-02-23",
         "hour": "amc",
         "label": "장 마감 후",
-        "epsEstimate": 2.9286
+        "epsEstimate": 2.9258
       }
     },
     "US:TSLA": {
@@ -255,20 +255,20 @@
       "name": "TSLA",
       "companyName": "Tesla Inc",
       "price": {
-        "value": 391.54,
-        "change": -1.79,
-        "pct": -0.46,
-        "date": "2026-12-21",
+        "value": 392.16,
+        "change": 0.62,
+        "pct": 0.16,
+        "date": "2026-12-22",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
         "companyName": "Tesla Inc",
         "price": {
-          "value": 391.54,
-          "change": -1.79,
-          "pct": -0.46,
-          "date": "2026-12-21",
+          "value": 392.16,
+          "change": 0.62,
+          "pct": 0.16,
+          "date": "2026-12-22",
           "currency": "USD"
         },
         "pe": 482.838,
@@ -320,7 +320,7 @@
         "usDate": "2027-01-26",
         "hour": "amc",
         "label": "장 마감 후",
-        "epsEstimate": 0.4686
+        "epsEstimate": 0.472
       }
     },
     "KR:003490": {
