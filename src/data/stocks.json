@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:50:01.837Z",
+  "updatedAt": "2026-12-31T21:50:01.854Z",
   "stocks": {
     "KR:005930": {
       "market": "KR",
@@ -42,42 +42,33 @@
             "revenue": 93837371000000,
             "op": 20073660000000,
             "net": 19641745000000,
-            "revenueYoY": 23.8,
-            "opYoY": 209.2,
-            "netYoY": 153.3
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 3Q",
             "revenue": 86061747000000,
             "op": 12166062000000,
             "net": 12225747000000,
-            "revenueYoY": 8.8,
-            "opYoY": 32.5,
-            "netYoY": 21
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 2Q",
             "revenue": 74566317000000,
             "op": 4676057000000,
             "net": 5116435000000,
-            "revenueYoY": 0.7,
-            "opYoY": -55.2,
-            "netYoY": -48
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 1Q",
             "revenue": 79140503000000,
             "op": 6685272000000,
             "net": 8222878000000,
-            "revenueYoY": 10,
-            "opYoY": 1.2,
-            "netYoY": 21.7
-          },
-          {
-            "label": "2024 4Q",
-            "revenue": 75788269000000,
-            "op": 6492703000000,
-            "net": 7754394000000,
             "revenueYoY": null,
             "opYoY": null,
             "netYoY": null
@@ -129,42 +120,33 @@
             "revenue": 32826653000000,
             "op": 19169574000000,
             "net": 15245953000000,
-            "revenueYoY": 66.1,
-            "opYoY": 137.2,
-            "netYoY": 90.4
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 3Q",
             "revenue": 24448929000000,
             "op": 11383390000000,
             "net": 12597538000000,
-            "revenueYoY": 39.1,
-            "opYoY": 61.9,
-            "netYoY": 119
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 2Q",
             "revenue": 22231952000000,
             "op": 9212851000000,
             "net": 6996216000000,
-            "revenueYoY": 35.4,
-            "opYoY": 68.5,
-            "netYoY": 69.8
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 1Q",
             "revenue": 17639141000000,
             "op": 7440504000000,
             "net": 8108195000000,
-            "revenueYoY": 41.9,
-            "opYoY": 157.8,
-            "netYoY": 323
-          },
-          {
-            "label": "2024 4Q",
-            "revenue": 19767035000000,
-            "op": 8082796000000,
-            "net": 8006487000000,
             "revenueYoY": null,
             "opYoY": null,
             "netYoY": null
@@ -181,29 +163,29 @@
       "name": "NVDA",
       "companyName": "Nvidia Corp",
       "price": {
-        "value": 136.67,
-        "change": -3.44,
-        "pct": -2.46,
-        "date": "2026-12-30",
+        "value": 134.85,
+        "change": -1.82,
+        "pct": -1.33,
+        "date": "2026-12-31",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
         "companyName": "Nvidia Corp",
         "price": {
-          "value": 136.67,
-          "change": -3.44,
-          "pct": -2.46,
-          "date": "2026-12-30",
+          "value": 134.85,
+          "change": -1.82,
+          "pct": -1.33,
+          "date": "2026-12-31",
           "currency": "USD"
         },
-        "pe": 15.0467,
+        "pe": 14.8621,
         "eps": 9.306799999999999,
         "revenueGrowthQ": 103.21,
         "netMargin": 62.53,
         "high52": 243.37,
         "low52": 118.25,
-        "marketCap": 3404400.2,
+        "marketCap": 3362640,
         "dividendYield": 0.03349
       },
       "earnings": [
@@ -255,29 +237,29 @@
       "name": "TSLA",
       "companyName": "Tesla Inc",
       "price": {
-        "value": 387.54,
-        "change": 3.3,
-        "pct": 0.86,
-        "date": "2026-12-30",
+        "value": 389.99,
+        "change": 2.45,
+        "pct": 0.63,
+        "date": "2026-12-31",
         "currency": "USD"
       },
       "financials": {},
       "metrics": {
         "companyName": "Tesla Inc",
         "price": {
-          "value": 387.54,
-          "change": 3.3,
-          "pct": 0.86,
-          "date": "2026-12-30",
+          "value": 389.99,
+          "change": 2.45,
+          "pct": 0.63,
+          "date": "2026-12-31",
           "currency": "USD"
         },
-        "pe": 483.0712,
+        "pe": 473.6312,
         "eps": 0.9095000000000001,
         "revenueGrowthQ": -0.17,
         "netMargin": 3.11,
-        "high52": 489.09,
+        "high52": 469.4,
         "low52": 297.38,
-        "marketCap": 1555489.2,
+        "marketCap": 1525092.6,
         "dividendYield": null
       },
       "earnings": [
@@ -364,42 +346,33 @@
             "revenue": 6496085120365,
             "op": 154915456739,
             "net": 18263805898,
-            "revenueYoY": 44.3,
-            "opYoY": -66.6,
-            "netYoY": -93.9
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 3Q",
             "revenue": 6026889432501,
             "op": 157543951103,
             "net": -278126408012,
-            "revenueYoY": 28.9,
-            "opYoY": -76.3,
-            "netYoY": -187.8
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 2Q",
             "revenue": 6210705839436,
             "op": 370083817468,
             "net": 557275604992,
-            "revenueYoY": 41.1,
-            "opYoY": -16.4,
-            "netYoY": 55.2
+            "revenueYoY": null,
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 1Q",
             "revenue": 6491861987200,
             "op": 431046202741,
             "net": 349859877409,
-            "revenueYoY": 51.3,
-            "opYoY": -19.8,
-            "netYoY": -13.9
-          },
-          {
-            "label": "2024 4Q",
-            "revenue": 4501764864977,
-            "op": 464080194303,
-            "net": 299257022272,
             "revenueYoY": null,
             "opYoY": null,
             "netYoY": null
@@ -452,8 +425,8 @@
             "op": 4047000000,
             "net": 5504000000,
             "revenueYoY": null,
-            "opYoY": -46.4,
-            "netYoY": 1509.4
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 3Q",
@@ -461,32 +434,23 @@
             "op": 14076000000,
             "net": 12219000000,
             "revenueYoY": null,
-            "opYoY": -3.3,
-            "netYoY": 14.7
+            "opYoY": null,
+            "netYoY": null
           },
           {
             "label": "2025 2Q",
             "revenue": 27029000000,
             "op": null,
             "net": 20726000000,
-            "revenueYoY": -93.8,
+            "revenueYoY": null,
             "opYoY": null,
-            "netYoY": 38.5
+            "netYoY": null
           },
           {
             "label": "2025 1Q",
             "revenue": 425447000000,
             "op": 27100000000,
             "net": 19286000000,
-            "revenueYoY": -10.2,
-            "opYoY": 106.2,
-            "netYoY": 89.3
-          },
-          {
-            "label": "2024 4Q",
-            "revenue": 634139000000,
-            "op": 7551000000,
-            "net": 342000000,
             "revenueYoY": null,
             "opYoY": null,
             "netYoY": null
